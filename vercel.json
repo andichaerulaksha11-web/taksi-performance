@@ -1,0 +1,10 @@
+{
+  "functions": {
+    "api/index.php": { "runtime": "vercel-php@0.7.4", "maxDuration": 30 }
+  },
+  "routes": [
+    { "src": "/(api/lib|dev|data)(/.*)?", "status": 404 },
+    { "handle": "filesystem" },
+    { "src": "/(.*)", "dest": "/api/index.php" }
+  ]
+}
