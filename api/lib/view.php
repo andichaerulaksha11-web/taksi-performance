@@ -19,7 +19,7 @@ $json = $data ? json_encode($data, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS |
 <body>
 <header class="site-header">
   <div class="wrap header-inner">
-    <img class="logo" src="/assets/logo.svg" alt="Logo Bosowa Taksi" width="104 px" height="104 px">
+    <img class="logo" src="/assets/logo.svg" alt="Logo Bosowa Taksi" width="52" height="52">
     <div>
       <div class="brand">BOSOWA TAKSI</div>
       <div class="brand-sub">DRIVER PERFORMANCE MONITOR</div>
